@@ -156,3 +156,5 @@ a.mk-card:hover{box-shadow:0 12px 30px rgba(22,35,74,.16);transform:translateY(-
 .mk-maptag{position:absolute;top:12px;right:12px;display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #e2dccb;border-radius:999px;padding:6px 18px 6px 6px;box-shadow:0 2px 8px rgba(22,35,74,.18);pointer-events:none}
 .mk-maptag .mk-ic{width:36px;height:36px}
 .mk-maptag h3{font-size:17px;font-weight:600;margin:0}
+.mk-info .it.mk-mapit{padding:0;overflow:hidden;display:block;min-height:300px;position:relative}
+.mk-info .it.mk-mapit .mk-mapbox{position:absolute;inset:0;min-height:0}
