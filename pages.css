@@ -166,3 +166,5 @@ a.mk-card:hover{box-shadow:0 12px 30px rgba(22,35,74,.16);transform:translateY(-
 .mk-pop{position:absolute;z-index:60;min-width:210px;max-width:calc(100vw - 24px);display:flex;flex-direction:column;background:#fff;border:1px solid #e2dccb;border-top:3px solid var(--gold);border-radius:8px;box-shadow:0 12px 30px rgba(22,35,74,.22);padding:6px}
 .mk-pop a,.mk-pop button{display:flex;align-items:center;min-height:44px;padding:0 14px;border:0;border-radius:6px;background:none;font:600 16px var(--body);color:var(--navy);text-decoration:none;text-align:left;cursor:pointer}
 .mk-pop a:hover,.mk-pop button:hover,.mk-pop a:focus-visible,.mk-pop button:focus-visible{background:var(--cream);outline:2px solid var(--gold);outline-offset:-2px}
+@media (max-width:480px){.mk-info .it a,.mk-info .it p{font-size:15px}.mk-info .it{gap:12px;padding:16px}}
+@media (max-width:360px){.mk-info .it a,.mk-info .it p{font-size:14px}.mk-info .it .mk-ic{width:38px;height:38px}.mk-info .it{padding:14px}}
