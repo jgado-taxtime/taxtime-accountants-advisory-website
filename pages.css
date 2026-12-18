@@ -137,3 +137,14 @@ a.mk-card:hover{box-shadow:0 12px 30px rgba(22,35,74,.16);transform:translateY(-
 @media (prefers-reduced-motion:reduce){a.mk-card{transition:none}a.mk-card:hover{transform:none}}
 
 .mk-card p a{display:inline-flex;align-items:center;min-height:44px}
+
+/* map (loads from Google only after the visitor presses Show map) */
+.mk-map{margin-top:20px}
+.mk-map-frame{position:relative;height:320px;background:#fff;border:1px solid #e2dccb;border-radius:8px;overflow:hidden}
+.mk-map-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.mk-map-frame .ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:8px;padding:28px}
+.mk-map-frame .t{font:700 20px var(--head);color:var(--navy)}
+.mk-map-frame .n{font-size:15px;color:#4D5671;max-width:34em;margin-bottom:8px}
+.mk-map-link{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-weight:600;color:var(--navy);text-decoration:underline}
+.mk-grid>.mk-map{flex:1 1 100%;margin-top:0}
+@media (max-width:820px){.mk-map-frame{height:280px}}
