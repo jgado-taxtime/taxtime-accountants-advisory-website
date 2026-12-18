@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css">
-<link rel="stylesheet" href="../pages.css">
+<link rel="stylesheet" href="../pages.css?v=8">
 </head><body>
 <a class="sr" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap"><a class="logo" href="../" aria-label="Tax Time Accountants Advisory, home"><img src="../assets/logo.svg" alt="Tax Time Accountants Advisory" width="180" height="44"></a><nav class="nav" aria-label="Main"><a href="../">Home</a><a href="../about-us/">About</a><div class="has-dd"><a href="../services/" aria-current="page">Services</a><div class="dd" aria-label="Services"><a href="../services/tax-preparation-compliance/">Tax Preparation</a><a href="../services/bookkeeping/">Bookkeeping</a><a href="../services/accounting-cost-control/">Accounting &amp; Cost Control</a><a href="../services/payroll-services/">Payroll</a><a class="dd-all" href="../services/">View all services</a></div></div><a href="../protection-plus/">Protection Plus</a><a href="../contact/">Contact</a><a class="btn" href="tel:+14072052555">Call 407-205-2555</a></nav><details class="menu"><summary>Menu</summary><nav aria-label="Main"><a href="../">Home</a><a href="../about-us/">About</a><a href="../services/" aria-current="page">Services</a><a href="../protection-plus/">Protection Plus</a><a href="../contact/">Contact</a><a href="tel:+14072052555">Call 407-205-2555</a></nav></details></div></header>
@@ -27,4 +27,25 @@
 <section class="mk-band"><div class="wrap"><div class="mk-cols"><div class="l"><div class="mk-rule"></div><h2>Ready to talk numbers?</h2><p class="t">Tell us about your business and we will point you to the right next step.</p></div><div class="r"><div class="btn-row"><a class="btn" href="tel:+14072052555">Call 407-205-2555</a><a class="btn ghost" href="mailto:info@taxtimeaccountantsfl.com">Email us</a></div><div class="addr">101 NE Third Ave, Ste 1500, Fort Lauderdale, FL 33301</div></div></div></div></section>
 </main>
 <footer class="site-footer"><div class="wrap"><div class="foot"><div class="brand"><div class="brand-name">Tax Time Accountants Advisory</div><p class="tagline"><span>MODERN ACCOUNTING.</span> <em>SMARTER BUSINESS.</em></p><div class="foot-contact"><p class="row"><img src="../assets/icon-location.svg" alt="" width="20" height="20"><span>101 NE Third Ave, Ste 1500<br>Fort Lauderdale, FL 33301</span></p><a class="row" href="tel:+14072052555"><img src="../assets/icon-phone.svg" alt="" width="20" height="20">407-205-2555</a><a class="row" href="mailto:info@taxtimeaccountantsfl.com"><img src="../assets/icon-email.svg" alt="" width="20" height="20">info@taxtimeaccountantsfl.com</a></div></div><div><h4>Services</h4><a href="../services/tax-preparation-compliance/">Tax Preparation</a><a href="../services/bookkeeping/">Bookkeeping</a><a href="../services/accounting-cost-control/">Accounting &amp; Cost Control</a><a href="../services/payroll-services/">Payroll</a><a href="../services/tax-advisory-planning/">Tax Advisory &amp; Planning</a><a href="../state-local-tax/">State &amp; Local Tax</a><a href="../services/audit-representation/">Audit Representation</a><a href="../services/business-formation/">Business Formation</a></div><div><h4>Company</h4><a href="../about-us/">About</a><a href="../services/">All Services</a><a href="../protection-plus/">Protection Plus</a><a href="../contact/">Contact</a></div><div class="connect"><h4>Connect</h4><a href="https://www.facebook.com/taxtimeaccountantsfl" target="_blank" rel="noopener"><img src="../assets/icon-facebook.png" alt="" width="22" height="22">Facebook</a><a href="https://www.instagram.com/taxtimeaccountantsfl" target="_blank" rel="noopener"><img src="../assets/icon-instagram.png" alt="" width="22" height="22">Instagram</a><a href="https://wa.me/17282079524" target="_blank" rel="noopener"><img src="../assets/icon-whatsapp.png" alt="" width="22" height="22">WhatsApp</a><a href="https://www.google.com/maps/place/Tax+Time+Accountants+Advisory/@26.12185,-80.136796,17z/data=!4m8!3m7!1s0x88d90118d58ad27b:0xf98f24eb0ac238c9!8m2!3d26.12185!4d-80.136796!9m1!1b1" target="_blank" rel="noopener"><img src="../assets/icon-google.png" alt="" width="22" height="22">Google Reviews</a></div></div><div class="legal">&copy; 2026 Tax Time Accountants Advisory. All rights reserved. &nbsp;<a href="../privacy-policy/" style="display:inline">Privacy</a> &middot; <a href="../terms-conditions/" style="display:inline">Terms</a></div></div></footer>
+<script>(function(){var pop=null,opener=null;
+function close(back){if(pop){pop.remove();pop=null}if(back&&opener){opener.focus()}opener=null}
+function copy(t,btn){var done=function(){var o=btn.getAttribute('data-l');btn.textContent='Copied';setTimeout(function(){btn.textContent=o},1600)};
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){fb(t,done)})}else{fb(t,done)}}
+function fb(t,done){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');done()}catch(e){}a.remove()}
+document.addEventListener('click',function(e){
+var a=e.target.closest&&e.target.closest('main a[href^="tel:"],main a[href^="mailto:"]');
+if(!a){if(pop&&!pop.contains(e.target))close(false);return}
+if(a.classList.contains('btn')||e.ctrlKey||e.metaKey||e.shiftKey)return;
+e.preventDefault();if(pop&&opener===a){close(true);return}close(false);opener=a;
+var ph=a.getAttribute('href').indexOf('tel:')===0,val=a.textContent.trim().replace(/^Call\s+/,'');
+var d=document.createElement('div');d.className='mk-pop';d.setAttribute('role','group');d.setAttribute('aria-label',ph?'Phone options':'Email options');
+var go=document.createElement('a');go.className='mk-pop-go';go.href=a.getAttribute('href');go.textContent=ph?'Call '+val:'Write an email';
+var cb=document.createElement('button');cb.type='button';cb.className='mk-pop-copy';cb.setAttribute('data-l',ph?'Copy number':'Copy email address');cb.textContent=cb.getAttribute('data-l');
+cb.addEventListener('click',function(){copy(val,cb)});
+d.appendChild(go);d.appendChild(cb);document.body.appendChild(d);pop=d;
+var r=a.getBoundingClientRect(),x=r.left+window.pageXOffset,y=r.bottom+window.pageYOffset+6,w=d.offsetWidth;
+if(x+w>document.documentElement.clientWidth-12)x=Math.max(12,document.documentElement.clientWidth-12-w);
+d.style.left=x+'px';d.style.top=y+'px';go.focus()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close(true)});
+})();</script>
 </body></html>
